@@ -1,0 +1,9 @@
+
+output "domain_name" {
+  value = aws_cloudfront_distribution.this.domain_name
+}
+
+output "distribution_arn" {
+  value       = aws_cloudfront_distribution.this.arn
+  description = "The ARN of the CloudFront distribution"
+}
